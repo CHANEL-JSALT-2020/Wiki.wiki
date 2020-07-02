@@ -74,3 +74,19 @@ sub-turn splits, a similar naming convention must be used and 'sentence' must be
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_6.png?raw=true)
 
 This figure illustrates the first few rows of a corpus 'sample' file 'sample_sentence.csv'.
+
+### Feature File: entity
+This .csv metadata file is used to reference named entities within a utterance. Alternative sub-utterance elements can be represented in files similar to this one.
+
+**Naming Convention:** the sentence file must must be named as "cccccc_entity.csv", where cccccc is the corpus index CID. For alternative
+sub-turn elements, a similar naming convention must be used and 'entity' must be replaced with the appropriate term (i.e. collocation, semrole, etc.)
+
+**Index and attributes:** the entity file must contain at least a SUID column. It might also contain other attribute columns:
+* SUID: the sub-utterance index cccccc-dddddd-uuuu-[xxxx,xxxx] identifying boundaries of the named entity in the utterance
+* named_entity: the raw text of the named entity (notice that this field is redundant as named entity texts are completely determined by SUIDs and can be extracted from column SEG in the main data file)
+* entity_type: the category of the named entity
+* any additional feature related to the entities must be included in this file
+
+![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_7.png?raw=true)
+
+This figure illustrates the first few rows of a corpus 'sample' file 'sample_entity.csv'.
