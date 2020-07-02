@@ -29,3 +29,17 @@ This .csv metadata file is used to save information that is relevant at the dial
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_2.png?raw=true)
 
 This figure illustrates the first few rows of a corpus 'sample' file 'sample_dialogueinfo.csv' 
+
+### Metdata File: audioreference
+This .csv metadata file is used to reference turns in the main file to the corresponding audio sources.
+
+**Naming Convention:** the audioreference file must must be named as "cccccc_audioreference.csv", where cccccc is the corpus index CID.
+
+**Index and attributes:** the audioreference file must contain the following columns:
+* TUID: the unique dialogue indexes in timestamp form cccccc-dddddd-uuuu-[hh:mm:ss.sss,hh:mm:ss.sss]
+* audio_file: the location and name of the audio file containing the dialogue turn.
+IMPORTANT: in the audioreference file, the timestamps in the TUID refers to the complete turn time span
+
+![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_3.png?raw=true)
+
+This figure illustrates the first few rows of a corpus 'sample' file 'sample_audioreference.csv' 
