@@ -9,7 +9,7 @@ Dialogue data sets are stored across multiple files. This are the supported type
 * **Feature**. Auxiliary files containing features extracted at the different levels of granularity (dialogue, turn, token, etc.)
 * **Annotation**. Auxiliary files containing quality metric annotations at the different levels of granularity (system, dialogue, turn, etc.)
 
-For detailed information on file formatting and naming conventions, follow the links for each file type.
+For detailed information on file formatting and naming conventions, [follow this link](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats).
 
 ### Standardized Indexing System 
 This indexing system allows to link pieces of information back and forth across the different files and different levels of granularity.
