@@ -102,7 +102,7 @@ include the name of the text column it applies to, i.e. if the tokenization is a
 * SUID: the sub-utterance index (if the tokenization is applied to a different split of the utterances)
 * tok_spacy: a string containing the tokenized text using the SpaCy tokenizer 
 * tok_bert: a string containing the tokenized text using the BERT tokenizer
-* tok_<other>: a string containing the tokenized text using any other tokenizer
+* tok_'other': a string containing the tokenized text using any 'other' tokenizer
 
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_5.png?raw=true)
 
