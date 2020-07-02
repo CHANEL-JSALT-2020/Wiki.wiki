@@ -6,15 +6,15 @@ Dialogue data sets are stored across multiple files. This are the supported type
 * **Readme**. A .txt file providing general information about the corpus (required)
 * **[Main](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#main-file-format)**. The main data file of the corpus in .csv format containing the raw text of the turns and the main indexes (required) 
 * **Metadata**. Auxiliary files providing complementary metadata related to the corpus such as dialogue boundaries, speech signals, etc. The supported metadata files are the following:
-     * **[dialogueinfo](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-dialogueinfo)**. Used to save information that is relevant at the dialogue level.
-     * **[audioreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-audioreference)**. Used to reference turns in the main file to the corresponding audio sources.
-     * **[corpusreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-corpusreference)**. Used to reference turns/dialogues to turns/dialogues in other corpora.
+     * **[dialogueinfo](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-dialogueinfo)** (CSV). Used to save information that is relevant at the dialogue level.
+     * **[audioreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-audioreference)** (CSV). Used to reference turns in the main file to the corresponding audio sources.
+     * **[corpusreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-corpusreference)** (CSV). Used to reference turns/dialogues to turns/dialogues in other corpora.
 * **Feature**. Auxiliary files containing features extracted at the different levels of granularity (dialogue, turn, token, etc.)
-     * **[sentence](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-sentence)**. Used to reference sentences (or other sub-utterance splits) within an utterance.
-     * **[entity](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-entity)**. Used to reference named entities (or other sub-utterance elements) within a utterance.
-     * **[tokenization](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-tokenization)**. Used to store tokenized versions of the text.
-     * **[static embedding](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-embedding-static)**. Used to store static embeddings such as word2vec, fasttext, glove, etc. (Text file)
-     * **[contextual embedding](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-embedding-contextual)**. Used to store contextual embeddings at word, sentence, turn or context level. (Pickle file)
+     * **[sentence](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-sentence)** (CSV). Used to reference sentences (or other sub-utterance splits) within an utterance.
+     * **[entity](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-entity)** (CSV). Used to reference named entities (or other sub-utterance elements) within a utterance.
+     * **[tokenization](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-tokenization)** (CSV). Used to store tokenized versions of the text.
+     * **[static embedding](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-embedding-static)** (TXT). Used to store static embeddings such as word2vec, fasttext, glove, etc.
+     * **[contextual embedding](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-embedding-contextual)** (PICKLE). Used to store contextual embeddings at word, sentence, turn or context level.
 * **Annotation**. Auxiliary files containing quality metric annotations at the different levels of granularity (system, dialogue, turn, etc.)
 
 For detailed information on file formatting and naming conventions, [follow this link](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats).
