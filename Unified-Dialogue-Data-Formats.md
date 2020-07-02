@@ -5,8 +5,10 @@ Dialogue data sets are stored across multiple files. This are the supported type
 * **Source**. The file or files containing the dialogue corpus in its original format (optional)
 * **Readme**. A .txt file providing general information about the corpus (required)
 * **[Main](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#main-file-format)**. The main data file of the corpus in .csv format containing the raw text of the turns and the main indexes (required) 
-* **Metadata**. Auxiliary files providing complementary metadata related to the corpus such as dialogue boundaries, speech signals, etc.
+* **Metadata**. Auxiliary files providing complementary metadata related to the corpus such as dialogue boundaries, speech signals, etc. The supported metadata files are the following:
      * **[dialogueinfo](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-dialogueinfo)**. Used to save information that is relevant at the dialogue level.
+     * **[audioreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-audioreference)**. Used to reference turns in the main file to the corresponding audio sources.
+     * **[corpusreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-corpusreference)**. Used to reference turns/dialogues to turns/dialogues in other corpora. This functionality allows to track data across different corpora when a new corpus is created by combining dialogues from different corpora
 * **Feature**. Auxiliary files containing features extracted at the different levels of granularity (dialogue, turn, token, etc.)
 * **Annotation**. Auxiliary files containing quality metric annotations at the different levels of granularity (system, dialogue, turn, etc.)
 
