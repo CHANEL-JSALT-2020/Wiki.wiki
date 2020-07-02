@@ -46,7 +46,7 @@ IMPORTANT: in the audioreference file, the timestamps in the TUID refers to the 
 This figure illustrates the first few rows of a corpus 'sample' file 'sample_audioreference.csv' 
 
 ### Metdata File: corpusreference
-This .csv metadata file is used to reference turns to turns in other corpora. This functionality allows to track data across different corpora when a new corpus is created by combining dialogues from different corpora.
+This .csv metadata file is used to reference turns/dialogues to turns/dialogues in other corpora. This functionality allows to track data across different corpora when a new corpus is created by combining dialogues from different corpora.
 
 **Naming Convention:** the corpusreference file must must be named as "cccccc_corpusreference.csv", where cccccc is the corpus index CID.
 
