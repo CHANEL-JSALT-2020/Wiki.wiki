@@ -38,6 +38,7 @@ This .csv metadata file is used to reference turns in the main file to the corre
 **Index and attributes:** the audioreference file must contain the following columns:
 * TUID: the unique dialogue indexes in timestamp form cccccc-dddddd-uuuu-[hh:mm:ss.sss,hh:mm:ss.sss]
 * audio_file: the location and name of the audio file containing the dialogue turn.
+
 IMPORTANT: in the audioreference file, the timestamps in the TUID refers to the complete turn time span
 
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_3.png?raw=true)
