@@ -118,7 +118,7 @@ This .txt file is used to store static embeddings such as word2vec, fasttext, gl
 
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_9.png?raw=true)
 
-This figure illustrates the first few lines of a static embedding file 'sample_emmbedding_word2vec300.txt'.
+This figure illustrates the first few lines of a static embedding file 'sample_embedding_word2vec300.txt'.
 
 ### Feature File: embedding (contextual)
 This .pkl (pickle) file is used to store contextual embeddings at either word, sentence, turn or context level
@@ -133,4 +133,4 @@ This .pkl (pickle) file is used to store contextual embeddings at either word, s
 
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_8.png?raw=true)
 
-This figure illustrates the first few lines of a contextual embedding file 'sample_emmbedding_spacy_sm.pkl'.
+This figure illustrates the first few lines of a contextual embedding file 'sample_embedding_spacy_sm.pkl'.
