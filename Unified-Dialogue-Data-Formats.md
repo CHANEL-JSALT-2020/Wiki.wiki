@@ -9,6 +9,7 @@ Dialogue data sets are stored across multiple files. This are the supported type
      * **[dialogueinfo](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-dialogueinfo)** (CSV). Used to save information that is relevant at the dialogue level.
      * **[audioreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-audioreference)** (CSV). Used to reference turns in the main file to the corresponding audio sources.
      * **[corpusreference](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-corpusreference)** (CSV). Used to reference turns/dialogues to turns/dialogues in other corpora.
+     * **context** (CSV). Used to provide dialogue context information at the turn and supra-turn level.
 * **Feature**. Auxiliary files containing features extracted at the different levels of granularity (dialogue, turn, token, etc.)
      * **[sentence](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-sentence)** (CSV). Used to reference sentences (or other sub-utterance splits) within an utterance.
      * **[entity](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-entity)** (CSV). Used to reference named entities (or other sub-utterance elements) within a utterance.
