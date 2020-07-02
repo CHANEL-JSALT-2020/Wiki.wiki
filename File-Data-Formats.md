@@ -60,3 +60,17 @@ This .csv metadata file is used to reference turns/dialogues to turns/dialogues 
 
 This figure illustrates the first few rows of a file 'sample_corpusreference.csv' mapping utterances from corpus 'sample' into other corpora.
 
+### Feature File: sentence
+This .csv metadata file is used to reference sentences within a turn. Alternative sub-turn splits can be represented in files similar to this one.
+
+**Naming Convention:** the sentence file must must be named as "cccccc_sentence.csv", where cccccc is the corpus index CID. For alternative
+sub-turn splits, a similar naming convention must be used and 'sentence' must be replaced with the appropriate term (i.e. chunk, clause, etc.)
+
+**Index and attributes:** the sentence file must contain at least a SUID column. It might also contain other optional columns:
+* SUID: the sub-utterance index cccccc-dddddd-uuuu-[xxxx,xxxx] identifying the boundaries of the sentence within an utterance
+* sentence_splits: the raw text of the sentences (notice that this field is redundant as sentence texts are completely determined by SUIDs and can be extracted from column SEG in the main data file)
+* any additional feature that can computed at the sentence level sentence level must be included in this file (polarity, intent, etc.)
+
+![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_6.png?raw=true)
+
+This figure illustrates the first few rows of a corpus 'sample' file 'sample_sentence.csv'.
