@@ -133,4 +133,4 @@ This .pkl (pickle) file is used to store contextual embeddings at either word, s
 
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_8.png?raw=true)
 
-This figure illustrates the first few lines of a contextual embedding file 'sample_emmbedding_spacy_sm.txt'.
+This figure illustrates the first few lines of a contextual embedding file 'sample_emmbedding_spacy_sm.pkl'.
