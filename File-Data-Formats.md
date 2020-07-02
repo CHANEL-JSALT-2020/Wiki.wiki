@@ -44,3 +44,19 @@ IMPORTANT: in the audioreference file, the timestamps in the TUID refers to the 
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_3.png?raw=true)
 
 This figure illustrates the first few rows of a corpus 'sample' file 'sample_audioreference.csv' 
+
+### Metdata File: corpusreference
+This .csv metadata file is used to reference turns to turns in other corpora. This functionality allows to track data across different corpora when a new corpus is created by combining dialogues from different corpora.
+
+**Naming Convention:** the corpusreference file must must be named as "cccccc_corpusreference.csv", where cccccc is the corpus index CID.
+
+**Index and attributes:** the corpusreference file must contain the following columns:
+* UID: the unique utterance indexes (if mapping across corpora is done at the turn level)
+* source_UID: the unique utterance indexes as in the source corpora (if mapping across corpora is done at the turn level)
+* DID: the unique dialogue indexes (if mapping across corpora is done at the dialogue level)
+* source_UID: the unique dialogue indexes as in the source corpora (if mapping across corpora is done at the dialogue level)
+
+![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_4.png?raw=true)
+
+This figure illustrates the first few rows of a corpus 'sample' file 'sample_corpusreference.csv' 
+
