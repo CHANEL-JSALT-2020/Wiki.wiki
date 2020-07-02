@@ -4,7 +4,7 @@ Chanel Unified Dialogue Data Formats provides guidelines on how to store, mainta
 Dialogue data sets are stored across multiple files. This are the supported types of files:
 * **Source**. The file or files containing the dialogue corpus in its original format (optional)
 * **Readme**. A .txt file providing general information about the corpus (required)
-* **Reference**. The main data file of the corpus in .csv format containing the raw text of the turns and the main indexes (required) 
+* **Main**. The main data file of the corpus in .csv format containing the raw text of the turns and the main indexes (required) 
 * **Metadata**. Auxiliary files providing complementary metadata related to the corpus such as dialogue boundaries, speech signals, etc.
 * **Feature**. Auxiliary files containing features extracted at the different levels of granularity (dialogue, turn, token, etc.)
 * **Annotation**. Auxiliary files containing quality metric annotations at the different levels of granularity (system, dialogue, turn, etc.)
