@@ -54,9 +54,9 @@ This .csv metadata file is used to reference turns to turns in other corpora. Th
 * UID: the unique utterance indexes (if mapping across corpora is done at the turn level)
 * source_UID: the unique utterance indexes as in the source corpora (if mapping across corpora is done at the turn level)
 * DID: the unique dialogue indexes (if mapping across corpora is done at the dialogue level)
-* source_UID: the unique dialogue indexes as in the source corpora (if mapping across corpora is done at the dialogue level)
+* source_DID: the unique dialogue indexes as in the source corpora (if mapping across corpora is done at the dialogue level)
 
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_4.png?raw=true)
 
-This figure illustrates the first few rows of a corpus 'sample' file 'sample_corpusreference.csv' 
+This figure illustrates the first few rows of a file 'sample_corpusreference.csv' mapping utterances from corpus 'sample' into other corpora.
 
