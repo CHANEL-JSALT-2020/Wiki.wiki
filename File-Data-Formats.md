@@ -90,3 +90,20 @@ sub-turn elements, a similar naming convention must be used and 'entity' must be
 ![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_7.png?raw=true)
 
 This figure illustrates the first few rows of a corpus 'sample' file 'sample_entity.csv'.
+
+### Feature File: tokenization
+This .csv metadata file is used to store tokenized text.
+
+**Naming Convention:** when the tokenization is applied to the SEG column of the main data file, the tokenization file must must be named as "cccccc_tokenization.csv", where cccccc is the corpus index CID. If the tokenization file refers to a different split of the data, its name must
+include the name of the text column it applies to, i.e. if the tokenization is applied to sentences, the file name must be "cccccc_tokenization_sentence_splits.csv"
+
+**Index and attributes:** the tokenization file must contain at least an index column (UID or SUID) and one or more tokenized text strings:
+* UID: the utterance index (if the tokenization is applied to the SEG column in the main data file)
+* SUID: the sub-utterance index (if the tokenization is applied to a different split of the utterances)
+* tok_spacy: a string containing the tokenized text using the SpaCy tokenizer 
+* tok_bert: a string containing the tokenized text using the BERT tokenizer
+* tok_<other>: a string containing the tokenized text using any other tokenizer
+
+![](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/blob/master/Documents/Images/sample_data_files_5.png?raw=true)
+
+This figure illustrates the first few rows of a corpus 'sample' file 'sample_tokenization.csv'.
