@@ -13,6 +13,8 @@ Dialogue data sets are stored across multiple files. This are the supported type
 * **Feature**. Auxiliary files containing features extracted at the different levels of granularity (dialogue, turn, token, etc.)
      * **[sentence](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-sentence)** (CSV). Used to reference sentences (or other sub-utterance splits) within an utterance.
      * **[entity](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-entity)** (CSV). Used to reference named entities (or other sub-utterance elements) within a utterance.
+     * **[pos]** (CSV). Used to assign Part-of-Speech tags to tokens within a utterances.
+     * **[parse]** (CSV). Used to store dependency parsing information related to utterances (or sub-utterance units)
      * **[tokenization](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-tokenization)** (CSV). Used to store tokenized versions of the text.
      * **[static embedding](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-embedding-static)** (TXT). Used to store static embeddings such as word2vec, fasttext, glove, etc.
      * **[contextual embedding](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#feature-file-embedding-contextual)** (PICKLE). Used to store contextual embeddings at word, sentence, turn or context level.
