@@ -6,7 +6,7 @@ Dialogue data sets are stored across multiple files. This are the supported type
 * **Readme**. A .txt file providing general information about the corpus (required)
 * **[Main](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#main-file-format)**. The main data file of the corpus in .csv format containing the raw text of the turns and the main indexes (required) 
 * **Metadata**. Auxiliary files providing complementary metadata related to the corpus such as dialogue boundaries, speech signals, etc.
-* * **[dialogueinfo](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-dialogueinfo)**. Used to save information that is relevant at the dialogue level.
+     * **[dialogueinfo](https://github.com/CHANEL-JSALT-2020/Wiki/wiki/File-Data-Formats#metdata-file-dialogueinfo)**. Used to save information that is relevant at the dialogue level.
 * **Feature**. Auxiliary files containing features extracted at the different levels of granularity (dialogue, turn, token, etc.)
 * **Annotation**. Auxiliary files containing quality metric annotations at the different levels of granularity (system, dialogue, turn, etc.)
 
@@ -47,9 +47,3 @@ For specific examples on how to use the indexing system, look at the examples de
 * The online version of the file_registry.csv file is maintained [here](https://docs.google.com/spreadsheets/d/1Iqu0HtTpQlHtJSkGWnCJU_Obl2dNhksM3nh3A4M6ecQ/edit#gid=162674165).
 * There is a demo available for version 1 of the tools in github folder [CHANEL-JSALT-2020/Evaluation-Metrics/demo-tools](https://github.com/CHANEL-JSALT-2020/Evaluation-Metrics/tree/master/demo_tools)
 * To run the demo you need to download the data from the S3 Bucket. Instructions are provided here.
-
-
-
-
-***
-* * 
